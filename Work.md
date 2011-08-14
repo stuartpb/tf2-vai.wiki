@@ -1,3 +1,4 @@
+<table>
 <tr><th colspan="2">Medic</th><tr>
 <tr title="Ubi concordia, ibi victoria"><td>assist_capturer</td>
   <td></td>
@@ -1024,3 +1025,4 @@
 <tr title="Death Metal"><td>waste_metal_grind</td>
   <td></td>
 </tr>
+</table>
