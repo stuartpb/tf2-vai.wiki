@@ -6,4 +6,4 @@ Destroy 5 enemy Engineer buildings during a single ÜberCharge from a Medic.
 
 ## Notes
 
-This achievement's icon is identical to [scout/destroy_buildings_being_built (If You Build It)](scout/destroy_buildings_being_built). All changes to one should be mirrored in the other.
+This achievement's icon is identical to [scout/destroy_buildings_being_built (If You Build It)](scout_destroy_buildings_being_built). All changes to one should be mirrored in the other.

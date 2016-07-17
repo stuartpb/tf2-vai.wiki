@@ -6,4 +6,4 @@ Destroy 25 sappers on buildings built by other team members.
 
 ## Notes
 
-This achievement's icon is identical to [demoman/killxsappingspies (Spynal Tap)](demoman/killxsappingspies). All changes to one should be mirrored in the other.
+This achievement's icon is identical to [demoman/killxsappingspies (Spynal Tap)](demoman_killxsappingspies). All changes to one should be mirrored in the other.
