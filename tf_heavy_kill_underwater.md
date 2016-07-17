@@ -1,4 +1,4 @@
-# heavy/kill_underwater (Krazy Ivan)
+# Krazy Ivan
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/heavy/kill_underwater.svg)
 

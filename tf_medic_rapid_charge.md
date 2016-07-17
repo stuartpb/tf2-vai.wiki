@@ -1,4 +1,4 @@
-# medic/rapid_charge (Trauma Queen)
+# Trauma Queen
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/medic/rapid_charge.svg)
 

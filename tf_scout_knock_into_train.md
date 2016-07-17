@@ -1,4 +1,4 @@
-# scout/knock_into_train (Fall Classic)
+# Fall Classic
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/scout/knock_into_train.svg)
 

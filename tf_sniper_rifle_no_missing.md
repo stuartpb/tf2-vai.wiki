@@ -1,4 +1,4 @@
-# sniper/rifle_no_missing (Be Efficient)
+# Be Efficient
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/sniper/rifle_no_missing.svg)
 

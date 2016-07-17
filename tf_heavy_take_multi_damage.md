@@ -1,4 +1,4 @@
-# heavy/take_multi_damage (Rasputin)
+# Rasputin
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/heavy/take_multi_damage.svg)
 

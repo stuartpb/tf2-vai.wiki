@@ -1,4 +1,4 @@
-# scout/assist_medic (Doctoring the Ball)
+# Doctoring the Ball
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/scout/assist_medic.svg)
 

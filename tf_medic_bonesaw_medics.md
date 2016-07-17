@@ -1,4 +1,4 @@
-# medic/bonesaw_medics (Peer Review)
+# Peer Review
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/medic/bonesaw_medics.svg)
 

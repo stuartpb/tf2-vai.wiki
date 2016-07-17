@@ -1,4 +1,4 @@
-# medic/assist_medic (Consultation)
+# Consultation
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/medic/assist_medic.svg)
 

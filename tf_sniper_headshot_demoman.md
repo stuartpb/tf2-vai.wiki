@@ -1,4 +1,4 @@
-# sniper/headshot_demoman (Socket to Him)
+# Socket to Him
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/sniper/headshot_demoman.svg)
 

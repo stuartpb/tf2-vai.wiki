@@ -1,4 +1,4 @@
-# medic/assist_scout (You'll Feel a Little Prick)
+# You'll Feel a Little Prick
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/medic/assist_scout.svg)
 

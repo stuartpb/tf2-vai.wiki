@@ -1,4 +1,4 @@
-# pyro/kill_teamwork (Second Degree Burn)
+# Second Degree Burn
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/pyro/kill_teamwork.svg)
 

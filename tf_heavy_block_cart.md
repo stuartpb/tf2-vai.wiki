@@ -1,4 +1,4 @@
-# heavy/block_cart (Stalin the Kart)
+# Stalin the Kart
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/heavy/block_cart.svg)
 

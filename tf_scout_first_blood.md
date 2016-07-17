@@ -1,4 +1,4 @@
-# scout/first_blood (First Blood)
+# First Blood
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/scout/first_blood.svg)
 

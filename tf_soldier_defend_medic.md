@@ -1,4 +1,4 @@
-# soldier/defend_medic (War Crime and Punishment)
+# War Crime and Punishment
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/soldier/defend_medic.svg)
 

@@ -1,4 +1,4 @@
-# medic/charge_blocker (Preventive Medicine)
+# Preventive Medicine
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/medic/charge_blocker.svg)
 

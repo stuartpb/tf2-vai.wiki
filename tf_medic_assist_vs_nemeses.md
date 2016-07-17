@@ -1,4 +1,4 @@
-# medic/assist_vs_nemeses (Doctor Assisted Homicide)
+# Doctor Assisted Homicide
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/medic/assist_vs_nemeses.svg)
 

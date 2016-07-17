@@ -1,4 +1,4 @@
-# engineer/kill_sentry_with_sentry (Patent Protection)
+# Patent Protection
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/engineer/kill_sentry_with_sentry.svg)
 

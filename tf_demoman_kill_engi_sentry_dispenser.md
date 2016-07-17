@@ -1,4 +1,4 @@
-# demoman/kill_engi_sentry_dispenser (The Argyle Sap)
+# The Argyle Sap
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/demoman/kill_engi_sentry_dispenser.svg)
 

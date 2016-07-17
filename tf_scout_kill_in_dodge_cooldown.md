@@ -1,4 +1,4 @@
-# scout/kill_in_dodge_cooldown (Retire the Runner)
+# Retire the Runner
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/scout/kill_in_dodge_cooldown.svg)
 

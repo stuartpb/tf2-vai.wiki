@@ -1,4 +1,4 @@
-# spy/backstab_grind (Spymaster)
+# Spymaster
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/spy/backstab_grind.svg)
 

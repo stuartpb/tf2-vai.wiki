@@ -1,4 +1,4 @@
-# demoman/kill_x_defending (Bravehurt)
+# Bravehurt
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/demoman/kill_x_defending.svg)
 

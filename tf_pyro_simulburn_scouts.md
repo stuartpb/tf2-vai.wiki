@@ -1,4 +1,4 @@
-# pyro/simulburn_scouts (Weenie Roast)
+# Weenie Roast
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/pyro/simulburn_scouts.svg)
 

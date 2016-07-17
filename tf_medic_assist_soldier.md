@@ -1,4 +1,4 @@
-# medic/assist_soldier (Blast Assist)
+# Blast Assist
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/medic/assist_soldier.svg)
 

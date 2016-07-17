@@ -1,4 +1,4 @@
-# soldier/gib_grind (Frags of our Fathers)
+# Frags of our Fathers
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/soldier/gib_grind.svg)
 

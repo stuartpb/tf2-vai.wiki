@@ -1,4 +1,4 @@
-# soldier/mvp (Medals of Honor)
+# Medals of Honor
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/soldier/mvp.svg)
 

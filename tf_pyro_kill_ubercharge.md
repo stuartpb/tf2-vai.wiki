@@ -1,4 +1,4 @@
-# pyro/kill_ubercharge (Pyrotechnics)
+# Pyrotechnics
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/pyro/kill_ubercharge.svg)
 

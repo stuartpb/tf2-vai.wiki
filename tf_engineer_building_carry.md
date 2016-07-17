@@ -1,4 +1,4 @@
-# engineer/building_carry (Texas Ranger)
+# Texas Ranger
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/engineer/building_carry.svg)
 

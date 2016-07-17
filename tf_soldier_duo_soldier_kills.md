@@ -1,4 +1,4 @@
-# soldier/duo_soldier_kills (Brothers in Harms)
+# Brothers in Harms
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/soldier/duo_soldier_kills.svg)
 

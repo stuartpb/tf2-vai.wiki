@@ -1,4 +1,4 @@
-# sniper/freezecam_hat (Be Polite)
+# Be Polite
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/sniper/freezecam_hat.svg)
 

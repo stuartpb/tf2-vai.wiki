@@ -1,4 +1,4 @@
-# medic/heal_engineer (Midwife Crisis)
+# Midwife Crisis
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/medic/heal_engineer.svg)
 

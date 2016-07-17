@@ -1,4 +1,4 @@
-# heavy/assist_heavy_grind (Soviet Union)
+# Soviet Union
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/heavy/assist_heavy_grind.svg)
 

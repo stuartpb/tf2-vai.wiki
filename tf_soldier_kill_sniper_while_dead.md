@@ -1,4 +1,4 @@
-# soldier/kill_sniper_while_dead (Mutually Assured Destruction)
+# Mutually Assured Destruction
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/soldier/kill_sniper_while_dead.svg)
 

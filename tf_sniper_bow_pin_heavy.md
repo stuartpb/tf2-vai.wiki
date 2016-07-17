@@ -1,4 +1,4 @@
-# sniper/bow_pin_heavy (William Tell Overkill)
+# William Tell Overkill
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/sniper/bow_pin_heavy.svg)
 

@@ -1,4 +1,4 @@
-# heavy/defend_medic (Party Loyalty)
+# Party Loyalty
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/heavy/defend_medic.svg)
 

@@ -1,4 +1,4 @@
-# scout/three_flagcaps (Triple Steal)
+# Triple Steal
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/scout/three_flagcaps.svg)
 

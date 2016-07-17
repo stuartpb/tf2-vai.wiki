@@ -1,4 +1,4 @@
-# engineer/sentry_kill_caps (No Man's Land)
+# No Man's Land
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/engineer/sentry_kill_caps.svg)
 

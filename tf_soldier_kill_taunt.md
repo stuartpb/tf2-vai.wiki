@@ -1,4 +1,4 @@
-# soldier/kill_taunt (Spray of Defeat)
+# Spray of Defeat
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/soldier/kill_taunt.svg)
 

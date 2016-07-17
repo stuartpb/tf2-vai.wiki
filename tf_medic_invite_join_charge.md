@@ -1,4 +1,4 @@
-# medic/invite_join_charge (House Call)
+# House Call
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/medic/invite_join_charge.svg)
 

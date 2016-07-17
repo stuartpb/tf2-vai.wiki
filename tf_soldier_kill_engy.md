@@ -1,4 +1,4 @@
-# soldier/kill_engy (Engineer to Eternity)
+# Engineer to Eternity
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/soldier/kill_engy.svg)
 

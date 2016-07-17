@@ -1,4 +1,4 @@
-# demoman/environmental_kill (He Who Celt It)
+# He Who Celt It
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/demoman/environmental_kill.svg)
 

@@ -1,4 +1,4 @@
-# spy/survive_burning (Burn Notice)
+# Burn Notice
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/spy/survive_burning.svg)
 

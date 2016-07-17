@@ -1,4 +1,4 @@
-# soldier/freezecam_gibs (Gore-a! Gore-a! Gore-a!)
+# Gore-a! Gore-a! Gore-a!
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/soldier/freezecam_gibs.svg)
 

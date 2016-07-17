@@ -1,4 +1,4 @@
-# medic/heal_callers (Grand Rounds)
+# Grand Rounds
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/medic/heal_callers.svg)
 

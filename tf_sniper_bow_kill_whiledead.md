@@ -1,4 +1,4 @@
-# sniper/bow_kill_whiledead (Dead Reckoning)
+# Dead Reckoning
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/sniper/bow_kill_whiledead.svg)
 

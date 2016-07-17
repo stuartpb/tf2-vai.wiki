@@ -1,4 +1,4 @@
-# soldier/defend_cap_thirty_times (Hamburger Hill)
+# Hamburger Hill
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/soldier/defend_cap_thirty_times.svg)
 

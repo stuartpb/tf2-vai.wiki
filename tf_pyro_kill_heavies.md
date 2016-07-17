@@ -1,4 +1,4 @@
-# pyro/kill_heavies (Makin' Bacon)
+# Makin' Bacon
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/pyro/kill_heavies.svg)
 

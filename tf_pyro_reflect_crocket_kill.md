@@ -1,4 +1,4 @@
-# pyro/reflect_crocket_kill (Hotshot)
+# Hotshot
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/pyro/reflect_crocket_kill.svg)
 

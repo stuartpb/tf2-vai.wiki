@@ -1,4 +1,4 @@
-# pyro/achieve_progress2 (Pyro Milestone 2)
+# Pyro Milestone 2
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/pyro/achieve_progress2.svg)
 

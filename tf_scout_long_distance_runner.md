@@ -1,4 +1,4 @@
-# scout/long_distance_runner (Race for the Pennant)
+# Race for the Pennant
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/scout/long_distance_runner.svg)
 

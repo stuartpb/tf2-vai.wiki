@@ -1,4 +1,4 @@
-# soldier/three_dominations (Dominator)
+# Dominator
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/soldier/three_dominations.svg)
 

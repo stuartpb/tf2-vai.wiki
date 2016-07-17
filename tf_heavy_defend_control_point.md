@@ -1,4 +1,4 @@
-# heavy/defend_control_point (Gorky Parked)
+# Gorky Parked
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/heavy/defend_control_point.svg)
 

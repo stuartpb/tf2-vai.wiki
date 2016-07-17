@@ -1,4 +1,4 @@
-# scout/start_and_finish_cap (Set the Table)
+# Set the Table
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/scout/start_and_finish_cap.svg)
 

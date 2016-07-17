@@ -1,4 +1,4 @@
-# medic/save_falling_teammate (Medical Intervention)
+# Medical Intervention
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/medic/save_falling_teammate.svg)
 

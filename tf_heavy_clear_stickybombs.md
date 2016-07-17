@@ -1,4 +1,4 @@
-# heavy/clear_stickybombs (0wn the Means of Production)
+# 0wn the Means of Production
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/heavy/clear_stickybombs.svg)
 

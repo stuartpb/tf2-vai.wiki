@@ -1,4 +1,4 @@
-# pyro/burn_medics_charged (Burn Ward)
+# Burn Ward
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/pyro/burn_medics_charged.svg)
 

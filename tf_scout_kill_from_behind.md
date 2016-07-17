@@ -1,4 +1,4 @@
-# scout/kill_from_behind (Caught Napping)
+# Caught Napping
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/scout/kill_from_behind.svg)
 

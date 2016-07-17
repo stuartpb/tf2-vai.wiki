@@ -1,4 +1,4 @@
-# soldier/rj_equalizer_kill (Duty Bound)
+# Duty Bound
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/soldier/rj_equalizer_kill.svg)
 

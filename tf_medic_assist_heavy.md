@@ -1,4 +1,4 @@
-# medic/assist_heavy (Blunt Trauma)
+# Blunt Trauma
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/medic/assist_heavy.svg)
 

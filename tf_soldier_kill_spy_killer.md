@@ -1,4 +1,4 @@
-# soldier/kill_spy_killer (War Crime Spybunal)
+# War Crime Spybunal
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/soldier/kill_spy_killer.svg)
 

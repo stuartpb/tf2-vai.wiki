@@ -1,4 +1,4 @@
-# spy/bump_cloaked_spy (Spies Like Us)
+# Spies Like Us
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/spy/bump_cloaked_spy.svg)
 

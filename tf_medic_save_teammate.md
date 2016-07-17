@@ -1,4 +1,4 @@
-# medic/save_teammate (Triage)
+# Triage
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/medic/save_teammate.svg)
 

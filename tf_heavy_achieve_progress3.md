@@ -1,4 +1,4 @@
-# heavy/achieve_progress3 (Heavy Milestone 3)
+# Heavy Milestone 3
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/heavy/achieve_progress3.svg)
 

@@ -1,4 +1,4 @@
-# sniper/jarate_reveal_spy (Jarring Transition)
+# Jarring Transition
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/sniper/jarate_reveal_spy.svg)
 

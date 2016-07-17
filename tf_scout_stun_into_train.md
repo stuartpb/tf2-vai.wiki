@@ -1,4 +1,4 @@
-# scout/stun_into_train (Foul Territory)
+# Foul Territory
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/scout/stun_into_train.svg)
 

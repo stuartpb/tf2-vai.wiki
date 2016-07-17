@@ -1,4 +1,4 @@
-# soldier/nemesis_shovel_kill (Trench Warfare)
+# Trench Warfare
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/soldier/nemesis_shovel_kill.svg)
 

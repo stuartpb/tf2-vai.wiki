@@ -1,4 +1,4 @@
-# soldier/kill_with_equalizer_while_hurt (Near Death Experience)
+# Near Death Experience
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/soldier/kill_with_equalizer_while_hurt.svg)
 

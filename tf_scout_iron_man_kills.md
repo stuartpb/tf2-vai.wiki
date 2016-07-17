@@ -1,4 +1,4 @@
-# scout/iron_man_kills (The Cycle)
+# The Cycle
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/scout/iron_man_kills.svg)
 

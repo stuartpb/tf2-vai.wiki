@@ -1,4 +1,4 @@
-# spy/revenge_with_backstab (Come in From the Cold)
+# Come in From the Cold
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/spy/revenge_with_backstab.svg)
 

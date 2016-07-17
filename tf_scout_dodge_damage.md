@@ -1,4 +1,4 @@
-# scout/dodge_damage (Artful Dodger)
+# Artful Dodger
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/scout/dodge_damage.svg)
 

@@ -1,4 +1,4 @@
-# heavy/fire_lots (Heavy Industry)
+# Heavy Industry
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/heavy/fire_lots.svg)
 

@@ -1,4 +1,4 @@
-# spy/kill_working_engy (Constructus Interruptus)
+# Constructus Interruptus
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/spy/kill_working_engy.svg)
 

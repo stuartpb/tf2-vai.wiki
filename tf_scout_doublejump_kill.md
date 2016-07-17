@@ -1,4 +1,4 @@
-# scout/doublejump_kill (Pop Fly)
+# Pop Fly
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/scout/doublejump_kill.svg)
 

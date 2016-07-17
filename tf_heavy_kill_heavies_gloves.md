@@ -1,4 +1,4 @@
-# heavy/kill_heavies_gloves (Borscht Belt)
+# Borscht Belt
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/heavy/kill_heavies_gloves.svg)
 

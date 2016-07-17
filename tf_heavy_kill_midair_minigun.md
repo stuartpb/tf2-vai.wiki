@@ -1,4 +1,4 @@
-# heavy/kill_midair_minigun (Marxman)
+# Marxman
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/heavy/kill_midair_minigun.svg)
 

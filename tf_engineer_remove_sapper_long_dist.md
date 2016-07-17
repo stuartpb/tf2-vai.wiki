@@ -1,4 +1,4 @@
-# engineer/remove_sapper_long_dist (Get Along!)
+# Get Along!
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/engineer/remove_sapper_long_dist.svg)
 

@@ -1,4 +1,4 @@
-# spy/backstab_medic_pair (May I Cut In?)
+# May I Cut In?
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/spy/backstab_medic_pair.svg)
 

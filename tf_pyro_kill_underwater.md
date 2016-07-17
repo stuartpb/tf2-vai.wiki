@@ -1,4 +1,4 @@
-# pyro/kill_underwater (Plan B)
+# Plan B
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/pyro/kill_underwater.svg)
 

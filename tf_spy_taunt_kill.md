@@ -1,4 +1,4 @@
-# spy/taunt_kill (The Man from P.U.N.C.T.U.R.E.)
+# The Man from P.U.N.C.T.U.R.E.
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/spy/taunt_kill.svg)
 

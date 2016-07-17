@@ -1,4 +1,4 @@
-# sniper/jarate_assists (Number One Assistant)
+# Number One Assistant
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/sniper/jarate_assists.svg)
 

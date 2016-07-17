@@ -1,4 +1,4 @@
-# heavy/kill_crit_punch (Communist Mani-Fisto)
+# Communist Mani-Fisto
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/heavy/kill_crit_punch.svg)
 

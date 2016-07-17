@@ -1,4 +1,4 @@
-# soldier/kill_five_stunned (The Longest Daze)
+# The Longest Daze
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/soldier/kill_five_stunned.svg)
 

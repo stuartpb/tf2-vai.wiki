@@ -1,4 +1,4 @@
-# pyro/kill_carriers (Cooking the Books)
+# Cooking the Books
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/pyro/kill_carriers.svg)
 

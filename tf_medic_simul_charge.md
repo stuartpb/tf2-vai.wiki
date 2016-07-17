@@ -1,4 +1,4 @@
-# medic/simul_charge (Group Health)
+# Group Health
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/medic/simul_charge.svg)
 

@@ -1,4 +1,4 @@
-# pyro/defend_points (Controlled Burn)
+# Controlled Burn
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/pyro/defend_points.svg)
 

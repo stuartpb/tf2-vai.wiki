@@ -1,4 +1,4 @@
-# heavy/eat_sandwiches (Konspicuous Konsumption)
+# Konspicuous Konsumption
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/heavy/eat_sandwiches.svg)
 

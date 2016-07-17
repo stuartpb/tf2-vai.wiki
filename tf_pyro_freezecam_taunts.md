@@ -1,4 +1,4 @@
-# pyro/freezecam_taunts (Freezer Burn)
+# Freezer Burn
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/pyro/freezecam_taunts.svg)
 

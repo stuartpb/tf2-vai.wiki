@@ -1,4 +1,4 @@
-# demoman/decapitate_players (Brainspotting)
+# Brainspotting
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/demoman/decapitate_players.svg)
 

@@ -1,4 +1,4 @@
-# pyro/dominate_leavesvr (BarbeQueQ)
+# BarbeQueQ
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/pyro/dominate_leavesvr.svg)
 

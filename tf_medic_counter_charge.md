@@ -1,4 +1,4 @@
-# medic/counter_charge (Double Blind Trial)
+# Double Blind Trial
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/medic/counter_charge.svg)
 

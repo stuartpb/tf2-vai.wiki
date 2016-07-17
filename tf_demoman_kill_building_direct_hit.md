@@ -1,4 +1,4 @@
-# demoman/kill_building_direct_hit (Blind Fire)
+# Blind Fire
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/demoman/kill_building_direct_hit.svg)
 

@@ -1,4 +1,4 @@
-# sniper/kill_weapons (Triple Prey)
+# Triple Prey
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/sniper/kill_weapons.svg)
 

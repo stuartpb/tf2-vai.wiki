@@ -1,4 +1,4 @@
-# heavy/first_to_cap (Vanguard Party)
+# Vanguard Party
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/heavy/first_to_cap.svg)
 

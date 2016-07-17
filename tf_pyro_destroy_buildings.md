@@ -1,4 +1,4 @@
-# pyro/destroy_buildings (Arsonist)
+# Arsonist
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/pyro/destroy_buildings.svg)
 

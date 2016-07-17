@@ -1,4 +1,4 @@
-# sniper/top_scoreboard_grind (My Brilliant Career)
+# My Brilliant Career
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/sniper/top_scoreboard_grind.svg)
 

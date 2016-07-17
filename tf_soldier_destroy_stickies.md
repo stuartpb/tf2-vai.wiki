@@ -1,4 +1,4 @@
-# soldier/destroy_stickies (Bomb Squaddie)
+# Bomb Squaddie
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/soldier/destroy_stickies.svg)
 

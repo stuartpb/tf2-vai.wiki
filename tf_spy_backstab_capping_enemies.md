@@ -1,4 +1,4 @@
-# spy/backstab_capping_enemies (Is It Safe?)
+# Is It Safe?
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/spy/backstab_capping_enemies.svg)
 

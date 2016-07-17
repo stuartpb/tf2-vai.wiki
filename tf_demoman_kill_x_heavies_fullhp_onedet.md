@@ -1,4 +1,4 @@
-# demoman/kill_x_heavies_fullhp_onedet (The Stickening)
+# The Stickening
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/demoman/kill_x_heavies_fullhp_onedet.svg)
 

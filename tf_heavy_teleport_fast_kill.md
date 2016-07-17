@@ -1,4 +1,4 @@
-# heavy/teleport_fast_kill (Five Second Plan)
+# Five Second Plan
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/heavy/teleport_fast_kill.svg)
 

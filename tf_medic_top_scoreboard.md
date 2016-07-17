@@ -1,4 +1,4 @@
-# medic/top_scoreboard (First Do No Harm)
+# First Do No Harm
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/medic/top_scoreboard.svg)
 

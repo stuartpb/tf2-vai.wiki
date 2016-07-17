@@ -1,4 +1,4 @@
-# spy/backstab_quick_kills (You Only Shiv Thrice)
+# You Only Shiv Thrice
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/spy/backstab_quick_kills.svg)
 

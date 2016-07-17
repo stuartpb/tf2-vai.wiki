@@ -1,4 +1,4 @@
-# pyro/camp_position (Camp Fire)
+# Camp Fire
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/pyro/camp_position.svg)
 

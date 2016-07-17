@@ -1,4 +1,4 @@
-# engineer/waste_metal_grind (Death Metal)
+# Death Metal
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/engineer/waste_metal_grind.svg)
 

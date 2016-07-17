@@ -1,4 +1,4 @@
-# demoman/damage_grind (Tartan Spartan)
+# Tartan Spartan
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/demoman/damage_grind.svg)
 

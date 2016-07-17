@@ -1,4 +1,4 @@
-# engineer/dispenser_heal_grind (Drugstore Cowboy)
+# Drugstore Cowboy
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/engineer/dispenser_heal_grind.svg)
 

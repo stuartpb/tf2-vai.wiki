@@ -1,4 +1,4 @@
-# pyro/reflect_projectiles (Hot Potato)
+# Hot Potato
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/pyro/reflect_projectiles.svg)
 

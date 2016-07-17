@@ -1,4 +1,4 @@
-# engineer/kill_spy_two_sappers (Quick Draw)
+# Quick Draw
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/engineer/kill_spy_two_sappers.svg)
 

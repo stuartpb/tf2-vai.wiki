@@ -1,4 +1,4 @@
-# heavy/kill_dominated (Icing on the Cake)
+# Icing on the Cake
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/heavy/kill_dominated.svg)
 

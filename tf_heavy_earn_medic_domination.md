@@ -1,4 +1,4 @@
-# heavy/earn_medic_domination (Red Oktoberfest)
+# Red Oktoberfest
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/heavy/earn_medic_domination.svg)
 

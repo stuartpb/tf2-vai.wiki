@@ -1,4 +1,4 @@
-# spy/fast_cap (On Her Majesty’s Secret Surface)
+# On Her Majesty’s Secret Surface
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/spy/fast_cap.svg)
 

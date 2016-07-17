@@ -1,4 +1,4 @@
-# demoman/taunt_kill (Scotch Tap)
+# Scotch Tap
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/demoman/taunt_kill.svg)
 

@@ -1,4 +1,4 @@
-# sniper/jarate_kill_melee (Jarate Chop)
+# Jarate Chop
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/sniper/jarate_kill_melee.svg)
 

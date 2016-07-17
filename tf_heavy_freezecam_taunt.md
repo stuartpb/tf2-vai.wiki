@@ -1,4 +1,4 @@
-# heavy/freezecam_taunt (Photostroika)
+# Photostroika
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/heavy/freezecam_taunt.svg)
 

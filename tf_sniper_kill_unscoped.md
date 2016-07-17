@@ -1,4 +1,4 @@
-# sniper/kill_unscoped (Trust Your Feelings)
+# Trust Your Feelings
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/sniper/kill_unscoped.svg)
 

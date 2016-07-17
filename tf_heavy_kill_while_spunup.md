@@ -1,4 +1,4 @@
-# heavy/kill_while_spunup (Permanent Revolution)
+# Permanent Revolution
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/heavy/kill_while_spunup.svg)
 

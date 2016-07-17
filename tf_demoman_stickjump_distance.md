@@ -1,4 +1,4 @@
-# demoman/stickjump_distance (Highland Fling)
+# Highland Fling
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/demoman/stickjump_distance.svg)
 

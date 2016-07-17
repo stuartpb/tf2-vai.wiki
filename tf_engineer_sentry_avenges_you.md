@@ -1,4 +1,4 @@
-# engineer/sentry_avenges_you (Frontier Justice)
+# Frontier Justice
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/engineer/sentry_avenges_you.svg)
 

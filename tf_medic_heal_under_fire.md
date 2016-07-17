@@ -1,4 +1,4 @@
-# medic/heal_under_fire (Quadruple Bypass)
+# Quadruple Bypass
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/medic/heal_under_fire.svg)
 

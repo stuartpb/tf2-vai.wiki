@@ -1,4 +1,4 @@
-# medic/extinguish_teammates (Infernal Medicine)
+# Infernal Medicine
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/medic/extinguish_teammates.svg)
 

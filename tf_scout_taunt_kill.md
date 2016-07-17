@@ -1,4 +1,4 @@
-# scout/taunt_kill (Out of the Park)
+# Out of the Park
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/scout/taunt_kill.svg)
 

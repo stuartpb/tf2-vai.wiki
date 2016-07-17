@@ -1,4 +1,4 @@
-# pyro/burn_spy_taunt (Got A Light?)
+# Got A Light?
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/pyro/burn_spy_taunt.svg)
 

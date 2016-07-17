@@ -1,4 +1,4 @@
-# sniper/kill_at_roundstart (Enemy at the Gate)
+# Enemy at the Gate
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/sniper/kill_at_roundstart.svg)
 

@@ -1,4 +1,4 @@
-# demoman/destroy_x_stickybombs (Robbed Royal)
+# Robbed Royal
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/demoman/destroy_x_stickybombs.svg)
 

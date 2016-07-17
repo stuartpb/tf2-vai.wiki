@@ -1,4 +1,4 @@
-# medic/bonesaw_spy_callers (FYI I am A Medic)
+# FYI I am A Medic
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/medic/bonesaw_spy_callers.svg)
 

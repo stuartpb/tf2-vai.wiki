@@ -1,4 +1,4 @@
-# engineer/dispenser_heal_group (Doc Holiday)
+# Doc Holiday
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/engineer/dispenser_heal_group.svg)
 

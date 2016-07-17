@@ -1,4 +1,4 @@
-# scout/double_jumps (Batter Up)
+# Batter Up
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/scout/double_jumps.svg)
 

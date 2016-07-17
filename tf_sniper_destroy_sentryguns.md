@@ -1,4 +1,4 @@
-# sniper/destroy_sentryguns (De-sentry-lized)
+# De-sentry-lized
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/sniper/destroy_sentryguns.svg)
 

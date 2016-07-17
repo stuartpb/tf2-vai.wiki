@@ -1,4 +1,4 @@
-# scout/fast_cap (Stealing Home)
+# Stealing Home
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/scout/fast_cap.svg)
 

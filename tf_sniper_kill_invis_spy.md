@@ -1,4 +1,4 @@
-# sniper/kill_invis_spy (Shoot the Breeze)
+# Shoot the Breeze
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/sniper/kill_invis_spy.svg)
 

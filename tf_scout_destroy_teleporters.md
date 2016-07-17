@@ -1,4 +1,4 @@
-# scout/destroy_teleporters (Closer)
+# Closer
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/scout/destroy_teleporters.svg)
 

@@ -1,4 +1,4 @@
-# spy/kill_cp_defenders (Point Breaker)
+# Point Breaker
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/spy/kill_cp_defenders.svg)
 

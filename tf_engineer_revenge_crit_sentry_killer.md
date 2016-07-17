@@ -1,4 +1,4 @@
-# engineer/revenge_crit_sentry_killer (Revengineering)
+# Revengineering
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/engineer/revenge_crit_sentry_killer.svg)
 

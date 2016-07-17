@@ -1,4 +1,4 @@
-# sniper/get_backstabbed (Consolation Prize)
+# Consolation Prize
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/sniper/get_backstabbed.svg)
 

@@ -1,4 +1,4 @@
-# spy/backstab_dominating_enemy (High Value Target)
+# High Value Target
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/spy/backstab_dominating_enemy.svg)
 

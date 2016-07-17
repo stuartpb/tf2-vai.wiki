@@ -1,4 +1,4 @@
-# pyro/ignite_flaregun (Attention Getter)
+# Attention Getter
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/pyro/ignite_flaregun.svg)
 

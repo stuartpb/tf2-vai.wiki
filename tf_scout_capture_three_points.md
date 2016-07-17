@@ -1,4 +1,4 @@
-# scout/capture_three_points (Triple Play)
+# Triple Play
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/scout/capture_three_points.svg)
 

@@ -1,4 +1,4 @@
-# engineer/destroy_stickies (How the Pests Was Gunned)
+# How the Pests Was Gunned
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/engineer/destroy_stickies.svg)
 

@@ -1,4 +1,4 @@
-# sniper/bow_pincushion (Pincushion)
+# Pincushion
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/sniper/bow_pincushion.svg)
 

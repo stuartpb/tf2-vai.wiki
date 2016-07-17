@@ -1,4 +1,4 @@
-# medic/assist_demoman (Medical Breakthrough)
+# Medical Breakthrough
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/medic/assist_demoman.svg)
 

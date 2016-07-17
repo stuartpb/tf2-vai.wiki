@@ -1,4 +1,4 @@
-# demoman/kill3_with_detonation (Pipebagger)
+# Pipebagger
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/demoman/kill3_with_detonation.svg)
 

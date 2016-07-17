@@ -1,4 +1,4 @@
-# sniper/dominate_sniper (Australian Rules)
+# Australian Rules
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/sniper/dominate_sniper.svg)
 

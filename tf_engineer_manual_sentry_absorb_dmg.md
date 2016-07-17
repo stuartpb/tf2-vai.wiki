@@ -1,4 +1,4 @@
-# engineer/manual_sentry_absorb_dmg (Building Block)
+# Building Block
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/engineer/manual_sentry_absorb_dmg.svg)
 

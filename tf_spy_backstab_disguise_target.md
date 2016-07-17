@@ -1,4 +1,4 @@
-# spy/backstab_disguise_target (Identity Theft)
+# Identity Theft
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/spy/backstab_disguise_target.svg)
 

@@ -1,4 +1,4 @@
-# pyro/damage_grind (Pyromancer)
+# Pyromancer
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/pyro/damage_grind.svg)
 

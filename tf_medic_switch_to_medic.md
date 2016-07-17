@@ -1,4 +1,4 @@
-# medic/switch_to_medic (Play Doctor)
+# Play Doctor
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/medic/switch_to_medic.svg)
 

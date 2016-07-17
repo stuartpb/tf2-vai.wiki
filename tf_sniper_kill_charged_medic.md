@@ -1,4 +1,4 @@
-# sniper/kill_charged_medic (Überectomy)
+# Überectomy
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/sniper/kill_charged_medic.svg)
 

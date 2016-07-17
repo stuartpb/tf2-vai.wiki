@@ -1,4 +1,4 @@
-# demoman/decapitate_players_fast (Left 4 Heads)
+# Left 4 Heads
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/demoman/decapitate_players_fast.svg)
 

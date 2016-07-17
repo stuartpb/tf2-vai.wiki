@@ -1,4 +1,4 @@
-# engineer/freezecam_taunt (Six-String Stinger)
+# Six-String Stinger
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/engineer/freezecam_taunt.svg)
 

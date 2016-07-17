@@ -1,4 +1,4 @@
-# scout/max_stuns (Moon Shot)
+# Moon Shot
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/scout/max_stuns.svg)
 

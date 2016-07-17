@@ -1,4 +1,4 @@
-# soldier/shoot_mult_crits (Crockets Are Such B.S.)
+# Crockets Are Such B.S.
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/soldier/shoot_mult_crits.svg)
 

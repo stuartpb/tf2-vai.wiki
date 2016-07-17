@@ -1,4 +1,4 @@
-# demoman/kill_player_after_tp (Loch Ness Bombster)
+# Loch Ness Bombster
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/demoman/kill_player_after_tp.svg)
 

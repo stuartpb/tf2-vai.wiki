@@ -1,4 +1,4 @@
-# soldier/destroy_sentry_out_of_range (Guns of the Navar0wned)
+# Guns of the Navar0wned
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/soldier/destroy_sentry_out_of_range.svg)
 

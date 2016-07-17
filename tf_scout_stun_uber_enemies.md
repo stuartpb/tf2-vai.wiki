@@ -1,4 +1,4 @@
-# scout/stun_uber_enemies (The Big Hurt)
+# The Big Hurt
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/scout/stun_uber_enemies.svg)
 

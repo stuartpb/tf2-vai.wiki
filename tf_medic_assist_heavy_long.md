@@ -1,4 +1,4 @@
-# medic/assist_heavy_long (Big Pharma)
+# Big Pharma
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/medic/assist_heavy_long.svg)
 

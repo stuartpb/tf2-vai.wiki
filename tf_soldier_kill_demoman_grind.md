@@ -1,4 +1,4 @@
-# soldier/kill_demoman_grind (Out, Damned Scot!)
+# Out, Damned Scot!
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/soldier/kill_demoman_grind.svg)
 

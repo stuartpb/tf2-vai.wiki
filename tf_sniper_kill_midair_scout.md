@@ -1,4 +1,4 @@
-# sniper/kill_midair_scout (Dropped Dead)
+# Dropped Dead
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/sniper/kill_midair_scout.svg)
 

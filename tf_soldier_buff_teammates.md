@@ -1,4 +1,4 @@
-# soldier/buff_teammates (The Boostie Boys)
+# The Boostie Boys
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/soldier/buff_teammates.svg)
 

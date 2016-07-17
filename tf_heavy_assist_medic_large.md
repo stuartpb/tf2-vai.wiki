@@ -1,4 +1,4 @@
-# heavy/assist_medic_large (Division of Labor)
+# Division of Labor
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/heavy/assist_medic_large.svg)
 

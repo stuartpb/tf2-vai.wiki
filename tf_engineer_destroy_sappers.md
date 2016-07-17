@@ -1,4 +1,4 @@
-# engineer/destroy_sappers (Fistful of Sappers)
+# Fistful of Sappers
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/engineer/destroy_sappers.svg)
 

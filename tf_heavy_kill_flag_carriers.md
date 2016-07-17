@@ -1,4 +1,4 @@
-# heavy/kill_flag_carriers (Crime and Punishment)
+# Crime and Punishment
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/heavy/kill_flag_carriers.svg)
 

@@ -1,4 +1,4 @@
-# demoman/kill_x_capping_onedet (Scotch Guard)
+# Scotch Guard
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/demoman/kill_x_capping_onedet.svg)
 

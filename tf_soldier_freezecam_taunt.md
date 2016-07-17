@@ -1,4 +1,4 @@
-# soldier/freezecam_taunt (Worth a Thousand Words)
+# Worth a Thousand Words
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/soldier/freezecam_taunt.svg)
 

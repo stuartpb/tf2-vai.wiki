@@ -1,4 +1,4 @@
-# scout/kill_charged_medics (Batting the Doctor)
+# Batting the Doctor
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/scout/kill_charged_medics.svg)
 

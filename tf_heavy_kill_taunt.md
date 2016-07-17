@@ -1,4 +1,4 @@
-# heavy/kill_taunt (Show Trial)
+# Show Trial
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/heavy/kill_taunt.svg)
 

@@ -1,4 +1,4 @@
-# sniper/taunt_kill (Shafted)
+# Shafted
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/sniper/taunt_kill.svg)
 

@@ -1,4 +1,4 @@
-# engineer/taunt_kill (Honky Tonk Man)
+# Honky Tonk Man
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/engineer/taunt_kill.svg)
 

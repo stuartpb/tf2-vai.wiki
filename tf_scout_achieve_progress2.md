@@ -1,4 +1,4 @@
-# scout/achieve_progress2 (Scout Milestone 2)
+# Scout Milestone 2
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/scout/achieve_progress2.svg)
 

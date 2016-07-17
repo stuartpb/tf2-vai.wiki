@@ -1,4 +1,4 @@
-# engineer/teleport_grind (Battle Rustler)
+# Battle Rustler
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/engineer/teleport_grind.svg)
 

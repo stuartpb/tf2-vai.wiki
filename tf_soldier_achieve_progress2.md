@@ -1,4 +1,4 @@
-# soldier/achieve_progress2 (Soldier Milestone 2)
+# Soldier Milestone 2
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/soldier/achieve_progress2.svg)
 

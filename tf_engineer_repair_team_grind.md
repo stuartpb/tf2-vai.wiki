@@ -1,4 +1,4 @@
-# engineer/repair_team_grind (Circle the Wagons)
+# Circle the Wagons
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/engineer/repair_team_grind.svg)
 

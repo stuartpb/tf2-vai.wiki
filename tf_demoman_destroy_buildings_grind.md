@@ -1,4 +1,4 @@
-# demoman/destroy_buildings_grind (Cry Some Moor!)
+# Cry Some Moor!
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/demoman/destroy_buildings_grind.svg)
 

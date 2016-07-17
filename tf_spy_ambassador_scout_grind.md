@@ -1,4 +1,4 @@
-# spy/ambassador_scout_grind (Who's Your Daddy?)
+# Who's Your Daddy?
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/spy/ambassador_scout_grind.svg)
 

@@ -1,4 +1,4 @@
-# spy/ambassador_grind (Diplomacy)
+# Diplomacy
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/spy/ambassador_grind.svg)
 

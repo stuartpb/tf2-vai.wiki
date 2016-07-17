@@ -1,4 +1,4 @@
-# scout/stun_capping_enemies (Brushback)
+# Brushback
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/scout/stun_capping_enemies.svg)
 

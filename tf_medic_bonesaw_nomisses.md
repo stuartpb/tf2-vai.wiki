@@ -1,4 +1,4 @@
-# medic/bonesaw_nomisses (Sawbones)
+# Sawbones
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/medic/bonesaw_nomisses.svg)
 

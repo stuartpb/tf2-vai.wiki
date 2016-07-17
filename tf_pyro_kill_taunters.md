@@ -1,4 +1,4 @@
-# pyro/kill_taunters (Dance Dance Immolation)
+# Dance Dance Immolation
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/pyro/kill_taunters.svg)
 

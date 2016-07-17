@@ -1,4 +1,4 @@
-# demoman/charge_kill (The Targe Charge)
+# The Targe Charge
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/demoman/charge_kill.svg)
 

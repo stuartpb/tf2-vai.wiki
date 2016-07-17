@@ -1,4 +1,4 @@
-# soldier/kill_on_fire (Semper Fry)
+# Semper Fry
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/soldier/kill_on_fire.svg)
 

@@ -1,4 +1,4 @@
-# demoman/kill_x_with_directpipe (Laddy Macdeth)
+# Laddy Macdeth
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/demoman/kill_x_with_directpipe.svg)
 

@@ -1,4 +1,4 @@
-# soldier/kill_group_with_crocket (Tri-Splatteral Damage)
+# Tri-Splatteral Damage
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/soldier/kill_group_with_crocket.svg)
 

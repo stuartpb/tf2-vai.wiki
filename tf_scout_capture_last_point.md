@@ -1,4 +1,4 @@
-# scout/capture_last_point (Side Retired)
+# Side Retired
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/scout/capture_last_point.svg)
 

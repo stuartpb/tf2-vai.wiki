@@ -1,4 +1,4 @@
-# demoman/destroy_buildings_with_medic (Tam O'Shatter)
+# Tam O'Shatter
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/demoman/destroy_buildings_with_medic.svg)
 

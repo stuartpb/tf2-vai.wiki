@@ -1,4 +1,4 @@
-# spy/sapper_teamwork (Joint Operation)
+# Joint Operation
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/spy/sapper_teamwork.svg)
 

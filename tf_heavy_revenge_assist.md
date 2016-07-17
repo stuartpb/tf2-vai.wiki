@@ -1,4 +1,4 @@
-# heavy/revenge_assist (Lenin A Hand)
+# Lenin A Hand
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/heavy/revenge_assist.svg)
 

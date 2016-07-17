@@ -1,4 +1,4 @@
-# sniper/kill_objectives (Not a Crazed Gunman, Dad)
+# Not a Crazed Gunman, Dad
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/sniper/kill_objectives.svg)
 

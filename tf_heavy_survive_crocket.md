@@ -1,4 +1,4 @@
-# heavy/survive_crocket (Crock Block)
+# Crock Block
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/heavy/survive_crocket.svg)
 

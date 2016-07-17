@@ -1,4 +1,4 @@
-# demoman/freezecam_rump (Second Eye)
+# Second Eye
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/demoman/freezecam_rump.svg)
 

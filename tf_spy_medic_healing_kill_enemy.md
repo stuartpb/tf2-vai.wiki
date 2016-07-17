@@ -1,4 +1,4 @@
-# spy/medic_healing_kill_enemy (Insurance Fraud)
+# Insurance Fraud
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/spy/medic_healing_kill_enemy.svg)
 

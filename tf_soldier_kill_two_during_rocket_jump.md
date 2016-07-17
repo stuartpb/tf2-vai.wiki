@@ -1,4 +1,4 @@
-# soldier/kill_two_during_rocket_jump (Death from Above)
+# Death from Above
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/soldier/kill_two_during_rocket_jump.svg)
 

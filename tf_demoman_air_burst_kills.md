@@ -1,4 +1,4 @@
-# demoman/air_burst_kills (Something Stickied This Way Comes)
+# Something Stickied This Way Comes
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/demoman/air_burst_kills.svg)
 

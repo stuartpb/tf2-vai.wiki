@@ -1,4 +1,4 @@
-# spy/ambassador_sniper_grind (Skullpluggery)
+# Skullpluggery
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/spy/ambassador_sniper_grind.svg)
 

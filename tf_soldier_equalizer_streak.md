@@ -1,4 +1,4 @@
-# soldier/equalizer_streak (Ain't Got Time to Bleed)
+# Ain't Got Time to Bleed
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/soldier/equalizer_streak.svg)
 

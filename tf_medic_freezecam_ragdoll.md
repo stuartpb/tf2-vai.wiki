@@ -1,4 +1,4 @@
-# medic/freezecam_ragdoll (Autopsy Report)
+# Autopsy Report
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/medic/freezecam_ragdoll.svg)
 

@@ -1,4 +1,4 @@
-# soldier/kill_pyro (Backdraft Dodger)
+# Backdraft Dodger
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/soldier/kill_pyro.svg)
 

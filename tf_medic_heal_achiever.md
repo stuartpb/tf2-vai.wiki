@@ -1,4 +1,4 @@
-# medic/heal_achiever (Bedside Manner)
+# Bedside Manner
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/medic/heal_achiever.svg)
 

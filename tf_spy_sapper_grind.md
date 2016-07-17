@@ -1,4 +1,4 @@
-# spy/sapper_grind (Sap Auteur)
+# Sap Auteur
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/spy/sapper_grind.svg)
 

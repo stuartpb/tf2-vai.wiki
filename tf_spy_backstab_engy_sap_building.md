@@ -1,4 +1,4 @@
-# spy/backstab_engy_sap_building (The Man with the Broken Guns)
+# The Man with the Broken Guns
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/spy/backstab_engy_sap_building.svg)
 

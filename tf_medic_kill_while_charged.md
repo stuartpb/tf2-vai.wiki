@@ -1,4 +1,4 @@
-# medic/kill_while_charged (Placebo Effect)
+# Placebo Effect
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/medic/kill_while_charged.svg)
 

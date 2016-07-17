@@ -1,4 +1,4 @@
-# heavy/heal_medikits (Redistribution of Health)
+# Redistribution of Health
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/heavy/heal_medikits.svg)
 

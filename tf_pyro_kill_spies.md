@@ -1,4 +1,4 @@
-# pyro/kill_spies (Firewall)
+# Firewall
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/pyro/kill_spies.svg)
 

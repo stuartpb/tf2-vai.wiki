@@ -1,4 +1,4 @@
-# engineer/freezecam_sentry (Uncivil Engineer)
+# Uncivil Engineer
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/engineer/freezecam_sentry.svg)
 

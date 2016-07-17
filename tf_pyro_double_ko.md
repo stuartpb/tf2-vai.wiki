@@ -1,4 +1,4 @@
-# pyro/double_ko (Dead Heat)
+# Dead Heat
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/pyro/double_ko.svg)
 

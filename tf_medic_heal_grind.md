@@ -1,4 +1,4 @@
-# medic/heal_grind (Chief of Staff)
+# Chief of Staff
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/medic/heal_grind.svg)
 

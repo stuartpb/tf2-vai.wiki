@@ -1,4 +1,4 @@
-# engineer/manual_sentry_kills_beyond_range (Pownd on the Range)
+# Pownd on the Range
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/engineer/manual_sentry_kills_beyond_range.svg)
 

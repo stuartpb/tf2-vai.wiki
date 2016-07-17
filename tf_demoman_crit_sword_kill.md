@@ -1,4 +1,4 @@
-# demoman/crit_sword_kill (Beat Me Up, Scotty)
+# Beat Me Up, Scotty
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/demoman/crit_sword_kill.svg)
 

@@ -1,4 +1,4 @@
-# demoman/duo_demoman_kills (Well Plaid!)
+# Well Plaid!
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/demoman/duo_demoman_kills.svg)
 

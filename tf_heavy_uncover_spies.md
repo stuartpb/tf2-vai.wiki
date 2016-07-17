@@ -1,4 +1,4 @@
-# heavy/uncover_spies (Spyalectical Materialism)
+# Spyalectical Materialism
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/heavy/uncover_spies.svg)
 

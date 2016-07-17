@@ -1,4 +1,4 @@
-# sniper/bow_kill_flagcarrier (Robbin’ Hood)
+# Robbin’ Hood
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/sniper/bow_kill_flagcarrier.svg)
 

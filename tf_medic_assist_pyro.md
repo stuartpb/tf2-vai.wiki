@@ -1,4 +1,4 @@
-# medic/assist_pyro (Autoclave)
+# Autoclave
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/medic/assist_pyro.svg)
 

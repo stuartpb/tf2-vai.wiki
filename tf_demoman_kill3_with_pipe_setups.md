@@ -1,4 +1,4 @@
-# demoman/kill3_with_pipe_setups (Sticky Thump)
+# Sticky Thump
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/demoman/kill3_with_pipe_setups.svg)
 

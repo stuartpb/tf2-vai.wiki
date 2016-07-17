@@ -1,4 +1,4 @@
-# engineer/kill_disguised_spy (The Wrench Connection)
+# The Wrench Connection
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/engineer/kill_disguised_spy.svg)
 

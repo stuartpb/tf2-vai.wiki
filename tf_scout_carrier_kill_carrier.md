@@ -1,4 +1,4 @@
-# scout/carrier_kill_carrier (Belittled Beleaguer)
+# Belittled Beleaguer
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/scout/carrier_kill_carrier.svg)
 

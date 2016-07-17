@@ -1,4 +1,4 @@
-# heavy/kill_shotgun (Rationing)
+# Rationing
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/heavy/kill_shotgun.svg)
 

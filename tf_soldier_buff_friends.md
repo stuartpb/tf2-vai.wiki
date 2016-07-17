@@ -1,4 +1,4 @@
-# soldier/buff_friends (Banner of Brothers)
+# Banner of Brothers
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/soldier/buff_friends.svg)
 

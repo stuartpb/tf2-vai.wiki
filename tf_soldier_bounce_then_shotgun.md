@@ -1,4 +1,4 @@
-# soldier/bounce_then_shotgun (For Whom the Shell Trolls)
+# For Whom the Shell Trolls
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/soldier/bounce_then_shotgun.svg)
 

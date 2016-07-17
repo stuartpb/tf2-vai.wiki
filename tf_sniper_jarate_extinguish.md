@@ -1,4 +1,4 @@
-# sniper/jarate_extinguish (Friendship is Golden)
+# Friendship is Golden
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/sniper/jarate_extinguish.svg)
 

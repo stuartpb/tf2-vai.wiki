@@ -1,4 +1,4 @@
-# spy/sap_building_backstab_engy (Sapsucker)
+# Sapsucker
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/spy/sap_building_backstab_engy.svg)
 

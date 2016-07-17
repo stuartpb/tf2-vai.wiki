@@ -1,4 +1,4 @@
-# sniper/kill_rjer (Jumper Stumper)
+# Jumper Stumper
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/sniper/kill_rjer.svg)
 

@@ -1,4 +1,4 @@
-# engineer/kill_assist (Deputized)
+# Deputized
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/engineer/kill_assist.svg)
 

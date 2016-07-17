@@ -1,4 +1,4 @@
-# engineer/help_manual_sentry (Rio Grind)
+# Rio Grind
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/engineer/help_manual_sentry.svg)
 

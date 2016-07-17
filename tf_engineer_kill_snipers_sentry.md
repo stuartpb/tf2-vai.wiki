@@ -1,4 +1,4 @@
-# engineer/kill_snipers_sentry (Breaking Morant)
+# Breaking Morant
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/engineer/kill_snipers_sentry.svg)
 

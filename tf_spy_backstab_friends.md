@@ -1,4 +1,4 @@
-# spy/backstab_friends (Agent Provocateur)
+# Agent Provocateur
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/spy/backstab_friends.svg)
 

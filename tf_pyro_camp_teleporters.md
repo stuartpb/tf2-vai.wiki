@@ -1,4 +1,4 @@
-# pyro/camp_teleporters (Trailblazer)
+# Trailblazer
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/pyro/camp_teleporters.svg)
 

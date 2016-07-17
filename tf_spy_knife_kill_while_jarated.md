@@ -1,4 +1,4 @@
-# spy/knife_kill_while_jarated (Wetwork)
+# Wetwork
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/spy/knife_kill_while_jarated.svg)
 

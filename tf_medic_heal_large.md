@@ -1,4 +1,4 @@
-# medic/heal_large (Intern)
+# Intern
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/medic/heal_large.svg)
 

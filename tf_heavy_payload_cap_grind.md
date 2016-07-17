@@ -1,4 +1,4 @@
-# heavy/payload_cap_grind (Pushkin the Kart)
+# Pushkin the Kart
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/heavy/payload_cap_grind.svg)
 

@@ -1,4 +1,4 @@
-# pyro/burn_rj_soldier (Pilot Light)
+# Pilot Light
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/pyro/burn_rj_soldier.svg)
 

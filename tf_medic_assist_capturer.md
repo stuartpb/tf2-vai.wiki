@@ -1,4 +1,4 @@
-# medic/assist_capturer (Ubi concordia, ibi victoria)
+# Ubi concordia, ibi victoria
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/medic/assist_capturer.svg)
 

@@ -1,4 +1,4 @@
-# demoman/stickyjump_cap (The High Road)
+# The High Road
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/demoman/stickyjump_cap.svg)
 

@@ -1,4 +1,4 @@
-# spy/backstab_enemy_switch_pyro (Slash and Burn)
+# Slash and Burn
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/spy/backstab_enemy_switch_pyro.svg)
 

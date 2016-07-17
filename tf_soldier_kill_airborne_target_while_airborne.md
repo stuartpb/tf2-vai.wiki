@@ -1,4 +1,4 @@
-# soldier/kill_airborne_target_while_airborne (Wings of Glory)
+# Wings of Glory
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/soldier/kill_airborne_target_while_airborne.svg)
 

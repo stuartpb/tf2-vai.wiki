@@ -1,4 +1,4 @@
-# medic/setup_charge (Surgical Prep)
+# Surgical Prep
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/medic/setup_charge.svg)
 

@@ -1,4 +1,4 @@
-# sniper/kill_failed_spy (Shock Treatment)
+# Shock Treatment
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/sniper/kill_failed_spy.svg)
 

@@ -1,4 +1,4 @@
-# engineer/revenge_crit_life (Unforgiven)
+# Unforgiven
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/engineer/revenge_crit_life.svg)
 

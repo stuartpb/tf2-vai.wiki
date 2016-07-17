@@ -1,4 +1,4 @@
-# sniper/headshot_post_invuln (Parting Shot)
+# Parting Shot
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/sniper/headshot_post_invuln.svg)
 

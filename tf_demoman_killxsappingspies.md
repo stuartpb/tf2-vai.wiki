@@ -1,4 +1,4 @@
-# demoman/killxsappingspies (Spynal Tap)
+# Spynal Tap
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/demoman/killxsappingspies.svg)
 

@@ -1,4 +1,4 @@
-# sniper/headshot_snipers (Self-destruct Sequence)
+# Self-destruct Sequence
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/sniper/headshot_snipers.svg)
 

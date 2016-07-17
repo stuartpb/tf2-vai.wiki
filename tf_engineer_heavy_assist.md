@@ -1,4 +1,4 @@
-# engineer/heavy_assist ((Not So) Lonely Are the Brave)
+# (Not So) Lonely Are the Brave
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/engineer/heavy_assist.svg)
 

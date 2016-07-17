@@ -1,4 +1,4 @@
-# heavy/kill_medic_pair (Class Struggle)
+# Class Struggle
 
 ![Image](https://stuartpb.github.io/tf2-vai/tf/heavy/kill_medic_pair.svg)
 
