@@ -6,4 +6,4 @@ Destroy 50 buildings.
 
 ## Notes
 
-This achievement's icon is identical to [pyro/destroy_buildings (Arsonist)](pyro_destroy_buildings). All changes to one should be mirrored in the other.
+This achievement's icon is identical to [pyro/destroy_buildings (Arsonist)](tf_pyro_destroy_buildings). All changes to one should be mirrored in the other.

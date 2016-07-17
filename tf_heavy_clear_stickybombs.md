@@ -6,4 +6,4 @@ Remove 20 stickybombs by killing the Demomen who produced them.
 
 ## Notes
 
-This achievement's icon is identical to [demoman/destroy_x_stickybombs (Robbed Royal)](demoman_destroy_x_stickybombs). All changes to one should be mirrored in the other.
+This achievement's icon is identical to [demoman/destroy_x_stickybombs (Robbed Royal)](tf_demoman_destroy_x_stickybombs). All changes to one should be mirrored in the other.
